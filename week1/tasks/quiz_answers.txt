@@ -1,28 +1,45 @@
 Week 1 quiz: your answers 🧠
 (Questions are in week1/quiz.pdf. No marks, no answer key: just your thinking.)
 
-Name:
+Name: Pravar
 
 Part A: multiple choice (write a, b, c or d)
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
+1.  c
+2.  d
+3.  a
+4.  c
+5.  d
+6.  b
+7.  b
+8.  c
+9.  a
+10. d
 
 Part B: short answers (3-5 lines each)
 
-1.
+1. The better price is earned only if the limit order fills. It is an
+average over many tries, and it includes the times the price runs away.
+Jill's order never filled, so she had to chase at 48.20. She risked a
+9 paise-per-share loss (9 cents) to try to save 6.
 
-2.
+2. FIFO: post early, at a good price, and don't cancel or resize without
+need, since that can lose your place in the queue. Pro-rata: post a
+bigger order, as timing barely matters. So pro-rata invites oversized
+orders. Depth then looks fake, gets cancelled fast, and a huge market
+order can fill you far more than you wanted.
 
-3.
+3. My standing order is a free option for others. They use it mostly when
+it helps them and hurts me, e.g. after news. Options are worth more when
+prices swing more. To be paid for giving a costlier option, I bid lower
+and ask higher, so the spread widens.
 
-4.
+4. No. The auction trades 7, from those who value it most to those who
+sell cheapest. Continuous adds Ben (2) and Bea (2 more) buying from Sam
+at 20.1 and Stu at 20.2, which destroys 0.6 of total surplus.
+Continuous: Sam, Stu, Ben, Bea get to trade and Sue earns 0.2 more;
+Bif pays 0.6 more and Bob 0.2 more. Sol is the same, Bud never trades.
 
-5.
+5. (a) Big news is released: old quotes are at the wrong price, and faster
+traders hit the bad side before I cancel.
+(b) My price feed lags or disconnects: I am quoting blind, can be filled
+again and again, and pile up losing inventory.
